@@ -1,0 +1,36 @@
+{
+  "format": "deploy-manifest-v1",
+  "base": "./",
+  "files": [
+    {
+      "path": "assets/index-UdcA4Y6h.js",
+      "bytes": 1484533,
+      "sha256": "848eb67bed7d75daa7243bb9234183e91f760c2620ab7d8f621b4ac3062ab590"
+    },
+    {
+      "path": "assets/kenney-rpgpack/ATTRIBUTION.md",
+      "bytes": 907,
+      "sha256": "45efc23423d0027d570a1e53d8e3938394f750e94e7810013c8f2857bbe36587"
+    },
+    {
+      "path": "assets/kenney-rpgpack/LICENSE.txt",
+      "bytes": 468,
+      "sha256": "8b32fd94a9ce59c2539e1347ce9e33200c215aa68d2d1c33f3ddf444e46bf990"
+    },
+    {
+      "path": "assets/kenney-rpgpack/RPGpack_sheet.png",
+      "bytes": 166723,
+      "sha256": "2e97c179eea9a2cbae386bbf5c06a9f698da8a4f57ebdc9ed5b74f14d064aa78"
+    },
+    {
+      "path": "game.html",
+      "bytes": 1706687,
+      "sha256": "24681c4617251d1678ee3e1f730a11436b2710482329395ff8f07d29b55d84e1"
+    },
+    {
+      "path": "index.html",
+      "bytes": 552,
+      "sha256": "a8a42a3922c1ef08de56a65fd3df822e7dcf9f915086699f4c333754c470946f"
+    }
+  ]
+}
