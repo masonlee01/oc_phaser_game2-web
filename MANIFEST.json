@@ -3,9 +3,9 @@
   "base": "./",
   "files": [
     {
-      "path": "assets/index-UdcA4Y6h.js",
-      "bytes": 1484533,
-      "sha256": "848eb67bed7d75daa7243bb9234183e91f760c2620ab7d8f621b4ac3062ab590"
+      "path": "assets/index-BOWnbj_U.js",
+      "bytes": 1501679,
+      "sha256": "342c355eee1462f2e73590f7c8028cd2047f9735322519807fb902aa8a47815a"
     },
     {
       "path": "assets/kenney-rpgpack/ATTRIBUTION.md",
@@ -23,14 +23,44 @@
       "sha256": "2e97c179eea9a2cbae386bbf5c06a9f698da8a4f57ebdc9ed5b74f14d064aa78"
     },
     {
+      "path": "assets/kenney-toon-characters/ATTRIBUTION.md",
+      "bytes": 2545,
+      "sha256": "287cd23e7473fe18146ccfaa5543fed0ecbdca8bb6e8c8756ccee889ae4366d2"
+    },
+    {
+      "path": "assets/kenney-toon-characters/LICENSE.txt",
+      "bytes": 611,
+      "sha256": "ac040c4af819a4b076443c567d72b94e806bb8e29d611e64ba714bd82828eab1"
+    },
+    {
+      "path": "assets/kenney-toon-characters/character_femaleAdventurer_sheet.png",
+      "bytes": 101149,
+      "sha256": "15ebb3b05e4941ca47bd704276b5718e887df22489f911ad14fc124758ebfe4d"
+    },
+    {
+      "path": "assets/kenney-toon-characters/character_maleAdventurer_sheet.png",
+      "bytes": 104269,
+      "sha256": "cc0dbd871ada2c107c400985163b0c78a53f4dc650005d4aa55d6b948baa5b04"
+    },
+    {
+      "path": "assets/kenney-toon-characters/character_malePerson_sheet.png",
+      "bytes": 96455,
+      "sha256": "24a9107cb5aca328d381999d5b0712005b4b0d36b59d4e8a985bddaafcbeecb9"
+    },
+    {
+      "path": "assets/kenney-toon-characters/character_zombie_sheet.png",
+      "bytes": 104101,
+      "sha256": "056d503661286d385bb84d7c158662f46f72e8918975e676dae37c058c64dcd2"
+    },
+    {
       "path": "game.html",
-      "bytes": 1707113,
-      "sha256": "a88b2fc9ba37b821fbf9473a46fa2cd461671c29d8dbf474e2bdc4d811a57e0c"
+      "bytes": 2266066,
+      "sha256": "cb7db0196b73ec40000065639d11e765ae1af3b12c24b4b28b748d17aa692896"
     },
     {
       "path": "index.html",
       "bytes": 552,
-      "sha256": "a8a42a3922c1ef08de56a65fd3df822e7dcf9f915086699f4c333754c470946f"
+      "sha256": "f429f56ee942da709ee861d9cc3ffbcc7aeea5347c753c9f8da63ad58ee56ab1"
     }
   ]
 }
